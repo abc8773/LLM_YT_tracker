@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T08:00:20+00:00",
+  "generated_at": "2026-12-02T09:37:14+00:00",
   "stats": {
     "channels": 8,
-    "videos": 858,
-    "transcripts": 159,
-    "analysis": 159,
-    "last_video_update": "2026-12-01T08:00:20+00:00"
+    "videos": 865,
+    "transcripts": 168,
+    "analysis": 168,
+    "last_video_update": "2026-12-02T09:37:14+00:00"
   },
   "channels": [
     {
@@ -15,7 +15,7 @@
       "handle": "@Deeplearningai",
       "url": "https://www.youtube.com/@DeepLearningAI/videos",
       "description": "Welcome to the official DeepLearning.AI YouTube channel! Here you can find the videos from our Coursera programs on machine learning as well as recorded events. DeepLearning.AI was founded in 2017 by machine learning and education pioneer Andrew Ng to fill a need for world-class AI education. DeepLearning.AI has created high-quality AI programs on Coursera that have gained an extensive global following. By providing a platform for education and fostering a tight-knit community, DeepLearning.AI has become the pathway for anyone looking to build an AI career.",
-      "last_checked_at": "2026-12-01T07:59:41+00:00"
+      "last_checked_at": "2026-12-02T09:36:35+00:00"
     },
     {
       "id": 2,
@@ -24,7 +24,7 @@
       "handle": "@googledeepmind",
       "url": "https://www.youtube.com/@GoogleDeepMind/videos",
       "description": "We live in an exciting time when AI research and technology are delivering extraordinary advances. In the coming years, AI \u2014 and ultimately artificial general intelligence (AGI) \u2014 has the potential to drive one of the greatest transformations in history. We\u2019re a team of scientists, engineers, ethicists and more, working to build the next generation of AI systems safely and responsibly. By solving some of the hardest scientific and engineering challenges of our time, we\u2019re working to create breakthrough technologies that could advance science, transform work, serve diverse communities \u2014 and improve billions of people\u2019s lives. Learn more about Google DeepMind: https://deepmind.google/about/",
-      "last_checked_at": "2026-12-01T07:59:41+00:00"
+      "last_checked_at": "2026-12-02T09:36:34+00:00"
     },
     {
       "id": 4,
@@ -33,7 +33,7 @@
       "handle": "@HuggingFace",
       "url": "https://www.youtube.com/@HuggingFace/videos",
       "description": "HuggingFace is the platform where the AI community collaborates on models, datasets, research papers and applications. Let's go open science and open-source!",
-      "last_checked_at": "2026-12-01T07:59:42+00:00"
+      "last_checked_at": "2026-12-02T09:36:35+00:00"
     },
     {
       "id": 8,
@@ -42,7 +42,7 @@
       "handle": "@LatentSpacePod",
       "url": "https://www.youtube.com/@LatentSpacePod/videos",
       "description": "The podcast & newsletter where 200,000+ AI Engineers gather to talk models, tools and ideas. Breaking news today you will use at work tomorrow! Full show notes and newsletter at https://latent.space",
-      "last_checked_at": "2026-12-01T07:59:41+00:00"
+      "last_checked_at": "2026-12-02T09:36:34+00:00"
     },
     {
       "id": 7,
@@ -51,7 +51,7 @@
       "handle": "@matthew_berman",
       "url": "https://www.youtube.com/@matthew_berman/videos",
       "description": "My mission is simple: to make the benefits of AI and emerging technology accessible to everyone, everywhere. I believe we are witnessing the most important technological shift of our lifetimes, and I am passionate about helping you understand what it all means. My team and I are not just serving the people building at the frontier; we stay close to the researchers and engineers to translate their work for a broader, curious audience. If you are deeply interested in AI and want to stay informed and competitive in a rapidly changing world, you belong here.",
-      "last_checked_at": "2026-12-01T07:59:43+00:00"
+      "last_checked_at": "2026-12-02T09:36:36+00:00"
     },
     {
       "id": 1,
@@ -60,7 +60,7 @@
       "handle": "@OpenAI",
       "url": "https://www.youtube.com/@OpenAI/videos",
       "description": "OpenAI\u2019s mission is to ensure that artificial general intelligence benefits all of humanity.",
-      "last_checked_at": "2026-12-01T07:59:40+00:00"
+      "last_checked_at": "2026-12-02T09:36:33+00:00"
     },
     {
       "id": 5,
@@ -69,7 +69,7 @@
       "handle": "@TwoMinutePapers",
       "url": "https://www.youtube.com/@TwoMinutePapers/videos",
       "description": "What a time to be alive!",
-      "last_checked_at": "2026-12-01T07:59:42+00:00"
+      "last_checked_at": "2026-12-02T09:36:36+00:00"
     },
     {
       "id": 6,
@@ -78,7 +78,7 @@
       "handle": "@YannicKilcher",
       "url": "https://www.youtube.com/@YannicKilcher/videos",
       "description": "I make videos about machine learning research papers, programming, and issues of the AI community, and the broader impact of AI in society. Twitter: https://twitter.com/ykilcher\nDiscord: https://ykilcher.com/discord\nBitChute: https://www.bitchute.com/channel/yannic-kilcher\nLinkedIn: https://www.linkedin.com/in/ykilcher\nBiliBili: https://space.bilibili.com/2017636191 If you want to support me, the best thing to do is to share out the content :) If you want to support me financially (completely optional and voluntary, but a lot of people have asked for this):\nSubscribeStar: https://www.subscribestar.com/yannickilcher\nPatreon: https://www.patreon.com/yannickilcher\nBitcoin (BTC): bc1q49lsw3q325tr58ygf8sudx2dqfguclvngvy2cq\nEthereum (ETH): 0x7ad3513E3B8f66799f507Aa7874b1B0eBC7F85e2\nLitecoin (LTC): LQW2TRyKYetVC8WjFkhpPhtpbDM4Vw7r9m\nMonero (XMR): 4ACL8AGrEo5hAir8A9CeVrW8pEauWvnp1WnSDZxW7tziCDLhZAGsgzhRQABDnFy8yuM9fWJDviJPHKRjV4FWt19CJZN9D4n",
-      "last_checked_at": "2026-12-01T07:59:42+00:00"
+      "last_checked_at": "2026-12-02T09:36:36+00:00"
     }
   ],
   "videos": [
@@ -6368,20 +6368,35 @@
       "url": "https://www.youtube.com/watch?v=hsy02uiKcAM",
       "thumbnail_url": null,
       "duration_seconds": 1560,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Joa\u0303o Moura: Building Recurring, Governed, and Embedded Enterprise Workflows: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "tools and apps",
+        "enterprise adoption"
+      ],
+      "keywords": [
+        "moura",
+        "building",
+        "recurring",
+        "governed",
+        "embedded",
+        "enterprise",
+        "workflows"
+      ],
+      "themes": [
+        "agents"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 161,
@@ -6392,20 +6407,33 @@
       "url": "https://www.youtube.com/watch?v=ycKLqk5tezw",
       "thumbnail_url": null,
       "duration_seconds": 1158,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Luke Kim: The Agent Data Stack\u2014Why Every AI Agent Needs Its Own Data Stack: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "agents"
+      ],
+      "keywords": [
+        "agent",
+        "data",
+        "stack",
+        "luke",
+        "every",
+        "needs"
+      ],
+      "themes": [
+        "agents"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 162,
@@ -6416,20 +6444,35 @@
       "url": "https://www.youtube.com/watch?v=MlVuNCP9uxs",
       "thumbnail_url": null,
       "duration_seconds": 1527,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Manos Koukoumidis & Stefan Webb: VibeML: Build your AI model in hours, not months: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "llm_overview"
+      ],
+      "keywords": [
+        "manos",
+        "koukoumidis",
+        "stefan",
+        "webb",
+        "vibeml",
+        "build",
+        "model",
+        "hours"
+      ],
+      "themes": [
+        "general_llm_news"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 163,
@@ -6440,20 +6483,32 @@
       "url": "https://www.youtube.com/watch?v=C5oYk1bn4_o",
       "thumbnail_url": null,
       "duration_seconds": 1824,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Daniel Beutel: Flower SuperGrid Agents: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "agents"
+      ],
+      "keywords": [
+        "daniel",
+        "beutel",
+        "flower",
+        "supergrid",
+        "agents"
+      ],
+      "themes": [
+        "agents"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 164,
@@ -6464,20 +6519,36 @@
       "url": "https://www.youtube.com/watch?v=CXd0kDikK0U",
       "thumbnail_url": null,
       "duration_seconds": 1123,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Or Dagan: Optimizing Accuracy, Cost, and Latency in Real-World Agents: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "agents"
+      ],
+      "keywords": [
+        "dagan",
+        "optimizing",
+        "accuracy",
+        "cost",
+        "latency",
+        "real-world",
+        "agents"
+      ],
+      "themes": [
+        "agents",
+        "benchmarks",
+        "inference"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 165,
@@ -6488,20 +6559,35 @@
       "url": "https://www.youtube.com/watch?v=L_47rVSuwBU",
       "thumbnail_url": null,
       "duration_seconds": 1043,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Andrew Filev: Multi Model Pipelines\u2014How to Get Better AI Results for Less: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "llm_overview"
+      ],
+      "keywords": [
+        "andrew",
+        "filev",
+        "multi",
+        "model",
+        "pipelines",
+        "better",
+        "results",
+        "less"
+      ],
+      "themes": [
+        "general_llm_news"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 166,
@@ -6512,20 +6598,35 @@
       "url": "https://www.youtube.com/watch?v=wKAeqSfIX5g",
       "thumbnail_url": null,
       "duration_seconds": 1584,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "DeepLearningAI",
       "channel_handle": "@Deeplearningai",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "AI Dev 26 x SF | Diamond Bishop: The Next 100 Agents. Building the Agent Native Office: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "DeepLearningAI"
+      ],
+      "topics": [
+        "agents"
+      ],
+      "keywords": [
+        "diamond",
+        "bishop",
+        "next",
+        "agents",
+        "building",
+        "agent",
+        "native",
+        "office"
+      ],
+      "themes": [
+        "agents"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 167,
@@ -6536,20 +6637,33 @@
       "url": "https://www.youtube.com/watch?v=HaaKUFAOi84",
       "thumbnail_url": null,
       "duration_seconds": 138,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "OpenAI",
       "channel_handle": "@OpenAI",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "Workspace agents in ChatGPT: Admin and builder controls: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "OpenAI"
+      ],
+      "topics": [
+        "agents"
+      ],
+      "keywords": [
+        "workspace",
+        "agents",
+        "chatgpt",
+        "admin",
+        "builder",
+        "controls"
+      ],
+      "themes": [
+        "agents"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 168,
@@ -6560,20 +6674,32 @@
       "url": "https://www.youtube.com/watch?v=ECkHTfvf2e8",
       "thumbnail_url": null,
       "duration_seconds": 112,
-      "transcript_status": "pending",
-      "analysis_status": "pending",
+      "transcript_status": "failed",
+      "analysis_status": "complete",
       "channel": "OpenAI",
       "channel_handle": "@OpenAI",
-      "transcript_source": null,
+      "transcript_source": "unavailable",
       "transcript_language": null,
-      "summary": null,
-      "analysis_model": null,
-      "prompt_version": null,
-      "speakers": [],
-      "topics": [],
-      "keywords": [],
-      "themes": [],
-      "confidence": null
+      "summary": "Create and edit presentations faster in PowerPoint: transcript available but too short for a strong automatic summary.",
+      "analysis_model": "heuristic-fallback",
+      "prompt_version": "video-analysis-v1",
+      "speakers": [
+        "OpenAI"
+      ],
+      "topics": [
+        "llm_overview"
+      ],
+      "keywords": [
+        "create",
+        "edit",
+        "presentations",
+        "faster",
+        "powerpoint"
+      ],
+      "themes": [
+        "general_llm_news"
+      ],
+      "confidence": 0.45
     },
     {
       "id": 169,
